@@ -13,7 +13,7 @@
     "@heroicons/react": "^2.2.0",
     "@libsql/client": "^0.15.15",
     "dotenv": "^17.2.3",
-    "drizzle-orm": "^0.44.6",
+    "drizzle-orm": "^0.45.2",
     "next": "15.5.14",
     "next-auth": "^5.0.0-beta.29",
     "react": "19.1.0",
